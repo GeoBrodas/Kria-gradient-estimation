@@ -42,6 +42,6 @@ You will be asked to change this password after your first login.
 
 ### Setup Kria firmware
 
-```
+```bash
 sudo apt install xlnx-firmware-hv260-smartcam
-``
+```
