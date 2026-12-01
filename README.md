@@ -1,7 +1,15 @@
 # Kria-gradient-estimation
 
-<!-- START doctoc -->
-<!-- END doctoc -->
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Setting up Kria KV260 board](#setting-up-kria-kv260-board)
+  - [Set up SD Card image](#set-up-sd-card-image)
+  - [Boot Kria board](#boot-kria-board)
+  - [Setup Kria firmware](#setup-kria-firmware)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 > Achtung! 
 > Always run the shutdown command to safely power off the AMD Kria board.
