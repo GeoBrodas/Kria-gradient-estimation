@@ -3,6 +3,8 @@
 <!-- START doctoc -->
 <!-- END doctoc -->
 
+> Achtung! Always run the shutdown command to safely power off the AMD Kria board.
+
 ## Setting up Kria KV260 board
 
 > Following boot instruction from [website](https://xilinx.github.io/kria-apps-docs/kv260/2022.1/linux_boot/ubuntu_22_04/build/html/docs/intro.html)
