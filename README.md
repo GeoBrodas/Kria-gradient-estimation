@@ -4,7 +4,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**
 
-- [Setting up Kria KV260 board](#setting-up-kria-kv260-board)
+- [Setting up Kria AMD KV260](#setting-up-kria-amd-kv260)
   - [Set up SD Card image](#set-up-sd-card-image)
   - [Boot Kria board](#boot-kria-board)
   - [Setup Kria firmware](#setup-kria-firmware)
