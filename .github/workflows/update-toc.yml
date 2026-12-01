@@ -3,8 +3,7 @@ name: Update README TOC
 on:
   push:
     branches:
-      - main
-      - test
+      - master
     paths:
       - "README.md"
 

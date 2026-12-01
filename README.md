@@ -3,7 +3,8 @@
 <!-- START doctoc -->
 <!-- END doctoc -->
 
-> Achtung! Always run the shutdown command to safely power off the AMD Kria board.
+> Achtung! 
+> Always run the shutdown command to safely power off the AMD Kria board.
 
 ## Setting up Kria KV260 board
 
