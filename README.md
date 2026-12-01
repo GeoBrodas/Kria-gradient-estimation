@@ -1,1 +1,18 @@
 # Kria-gradient-estimation
+
+## Table of contents
+
+## Setting up Kria KV260 board
+
+> Following boot instruction from [website](https://xilinx.github.io/kria-apps-docs/kv260/2022.1/linux_boot/ubuntu_22_04/build/html/docs/intro.html)
+
+### Set up SD Card image
+
+Install the latest image from the official website. Please note which image you are installing - whether server/desktop.
+Make sure to download the [22.04 LTS Desktop image](https://ubuntu.com/download/amd#kria-k26:~:text=Ubuntu%20Desktop%2022.04%20LTS), as the same works on AMD Kria with pre-loaded applications.
+
+Next download the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and flash the SD card. After installation, since we are installing a custom image (outside Raspeberry Pi ecosystem), go to `OS/Use custom` and select the image file that you have downloaded to flash.
+
+![alt text](image.png)
+
+Go to storage tab, and select storage device. In the writing section, review the summary and begin writing process. Eject the storage device safely from the PC.
