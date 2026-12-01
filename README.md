@@ -40,8 +40,7 @@ password - ubuntu
 
 You will be asked to change this password after your first login.
 
-### Setup Kria firmware
+## Resources
 
-```bash
-sudo apt install xlnx-firmware-hv260-smartcam
-```
+1. [Setting up Kria KV260 (Official AMD guide)](https://xilinx.github.io/kria-apps-docs/kv260/2022.1/linux_boot/ubuntu_22_04/build/html/docs/intro.html)
+2. [Setting up KV260-smartcam om Kria (Official AMD guide)](https://xilinx.github.io/kria-apps-docs/kv260/2022.1/build/html/docs/smartcamera/smartcamera_landing.html)
