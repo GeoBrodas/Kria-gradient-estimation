@@ -1,6 +1,7 @@
 # Kria-gradient-estimation
 
-## Table of contents
+<!-- START doctoc -->
+<!-- END doctoc -->
 
 ## Setting up Kria KV260 board
 
@@ -13,6 +14,23 @@ Make sure to download the [22.04 LTS Desktop image](https://ubuntu.com/download/
 
 Next download the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and flash the SD card. After installation, since we are installing a custom image (outside Raspeberry Pi ecosystem), go to `OS/Use custom` and select the image file that you have downloaded to flash.
 
-![alt text](image.png)
+![alt text](media/image.png)
 
 Go to storage tab, and select storage device. In the writing section, review the summary and begin writing process. Eject the storage device safely from the PC.
+
+### Boot Kria board
+
+Go ahead and directly boot up the Kria board with the newly flashed SD card image. You should be greeted with a Login page. The default credentials are as follows - 
+
+```
+username - ubuntu
+password - ubuntu
+```
+
+You will be asked to change this password after your first login.
+
+### Setup Kria firmware
+
+```
+sudo apt install xlnx-firmware-hv260-smartcam
+``
